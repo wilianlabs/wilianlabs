@@ -14,7 +14,7 @@ Transformo problemas de operação em projetos de software com regras explícita
 
 [**Portfólio completo, código e evidências →**](https://github.com/wilianlabs/engineering-portfolio)
 
-Busco oportunidades remotas em desenvolvimento de software, backend, automação, dados e qualidade. Nos projetos públicos, trabalho com Python, JavaScript, Node.js e SQL, desenvolvendo e revisando soluções com apoio de IA/Codex.
+Busco oportunidades remotas em desenvolvimento de software, backend, automação, dados e qualidade. Nos projetos públicos, trabalho com Python, JavaScript, Node.js e SQL, com foco em regras de negócio, validação e manutenção.
 
 Os exemplos financeiros usam dados fictícios; a pousada é um projeto demonstrativo. Cada estudo de caso descreve o que funciona, como testar e os limites da implementação.
 
